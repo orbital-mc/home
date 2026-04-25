@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>OrbitalMC - A New Era Begins</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- BACKGROUND CANVAS -->
+<canvas id="bg"></canvas>
+
+<!-- TOP NAV -->
+<header class="top">
+  <a class="brand" href="#">
+    <div class="brand-logo">
+      <img src="logo.png" alt="OrbitalMC">
+    </div>
+    <div class="brand-name">Orbital<span>MC</span></div>
+  </a>
+
+  <nav class="nav">
+    <a class="nav-link on" href="#home">Home</a>
+    <a class="nav-link" href="#features">Features</a>
+    <a class="nav-link" href="#discord">Discord</a>
+  </nav>
+
+  <div class="top-actions">
+    <button class="btn btn-ghost btn-sm" id="ip-btn">
+      IP: orbital-mc.xyz
+    </button>
+
+    <a class="btn btn-discord btn-sm" href="https://discord.gg/235YAEKcAD" target="_blank">
+      <i class="fab fa-discord"></i> Join
+    </a>
+
+    <button class="icon-btn" onclick="toggleMenu()">
+      <span class="hamburger"><span></span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+
+    <div>
+      <div class="kicker">
+        <span class="dot"></span>
+        Survival • PvP • Guilds • Space Era
+      </div>
+
+      <h1 class="h1">
+        Conquer the
+        <span class="h1-accent">OrbitalMC Network</span>
+      </h1>
+
+      <p class="lead">
+        Step into a world where survival meets legend. Build empires, fight wars,
+        and rise through a space-inspired Minecraft universe.
+      </p>
+
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#join">
+          <i class="fas fa-play"></i> Begin Journey
+        </a>
+
+        <a class="btn btn-ghost" href="#features">
+          Explore Features
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-n">24/7</div>
+          <div class="stat-l">Uptime</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n">100+</div>
+          <div class="stat-l">Players</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n">6</div>
+          <div class="stat-l">Game Modes</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n">∞</div>
+          <div class="stat-l">Adventure</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT CARD -->
+    <div class="card card-hero">
+
+      <div class="card-row">
+        <div class="status">
+          <div class="status-dot"></div>
+          <div class="mono muted">Server Status</div>
+        </div>
+        <div class="pill pill-live">ONLINE</div>
+      </div>
+
+      <div class="ip-card">
+        <div class="ip-label">SERVER IP</div>
+        <div class="ip-value mono">orbital-mc.xyz</div>
+        <button class="btn btn-primary btn-sm" onclick="copyIP()">Copy</button>
+      </div>
+
+      <div class="grid-2">
+        <div class="mini">
+          <div class="mini-k">Mode</div>
+          <div class="mini-v">Strength</div>
+        </div>
+        <div class="mini">
+          <div class="mini-k">Theme</div>
+          <div class="mini-v">Space / Orbital</div>
+        </div>
+      </div>
+
+      <div class="card-foot">
+        <a class="btn btn-discord btn-sm" href="https://discord.gg/235YAEKcAD">
+          Discord
+        </a>
+        <a class="btn btn-ghost btn-sm" href="#features">
+          More Info
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section alt features-wrap" id="features">
+  <div class="wrap">
+
+    <div class="section-head">
+      <div class="eyebrow">Features</div>
+      <h2 class="h2">Legendary Features</h2>
+      <p class="p">Cutting-edge systems built for a next-gen Minecraft experience.</p>
+    </div>
+
+    <!-- THIS IS THE IMPORTANT BOX -->
+    <div class="features-panel">
+
+      <div class="feature-grid">
+
+        <div class="f-card">
+          <div class="f-top">
+            <div class="f-ico"><i class="fas fa-dna"></i></div>
+            <div class="f-title">Custom Gamemodes</div>
+          </div>
+          <div class="f-desc">Unique Orbital-designed game modes built from scratch.</div>
+        </div>
+
+        <div class="f-card">
+          <div class="f-top">
+            <div class="f-ico"><i class="fas fa-fire"></i></div>
+            <div class="f-title">PvP Arenas</div>
+          </div>
+          <div class="f-desc">Competitive ranked combat with custom mechanics.</div>
+        </div>
+
+        <div class="f-card">
+          <div class="f-top">
+            <div class="f-ico"><i class="fas fa-mountain"></i></div>
+            <div class="f-title">Massive Worlds</div>
+          </div>
+          <div class="f-desc">Exploration-driven survival with hidden secrets.</div>
+        </div>
+
+        <div class="f-card">
+          <div class="f-top">
+            <div class="f-ico"><i class="fas fa-users"></i></div>
+            <div class="f-title">Guild Wars</div>
+          </div>
+          <div class="f-desc">Team up, conquer, and dominate territory.</div>
+        </div>
+
+        <div class="f-card">
+          <div class="f-top">
+            <div class="f-ico"><i class="fas fa-gem"></i></div>
+            <div class="f-title">Progression</div>
+          </div>
+          <div class="f-desc">Level up skills, unlock abilities, dominate others.</div>
+        </div>
+
+        <div class="f-card">
+          <div class="f-top">
+            <div class="f-ico"><i class="fas fa-rocket"></i></div>
+            <div class="f-title">Updates</div>
+          </div>
+          <div class="f-desc">New content drops regularly with events.</div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- DISCORD -->
+<section class="section" id="discord">
+  <div class="wrap discord-grid">
+
+    <div>
+      <div class="section-head">
+        <div class="eyebrow">Community</div>
+        <h2 class="h2">Join Our Discord</h2>
+        <p class="p">Connect with players, get updates, and join events.</p>
+      </div>
+
+      <div class="discord-points">
+        <div class="point"><span class="point-ico">✔</span> Live updates</div>
+        <div class="point"><span class="point-ico">✔</span> Events & giveaways</div>
+        <div class="point"><span class="point-ico">✔</span> Staff support</div>
+      </div>
+    </div>
+
+    <div class="card discord-card">
+      <div class="discord-brand">
+        <div class="brand-logo">
+          <img src="logo.png">
+        </div>
+        <div class="discord-name">Orbital<span>MC</span></div>
+      </div>
+
+      <a class="btn btn-discord" href="https://discord.gg/235YAEKcAD">
+        Join Discord
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- TOAST -->
+<div class="toast" id="toast">Copied!</div>
+
+<script>
+function copyIP(){
+  navigator.clipboard.writeText("orbital-mc.xyz");
+  showToast("IP Copied!");
+}
+
+function showToast(msg){
+  const t = document.getElementById("toast");
+  t.innerText = msg;
+  t.classList.add("show");
+  setTimeout(()=>t.classList.remove("show"),2000);
+}
+
+function toggleMenu(){
+  document.body.classList.toggle("menu-open");
+}
+</script>
+
+</body>
+</html>
